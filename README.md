@@ -211,3 +211,7 @@ open for anyone to use, change, and share; the paid Gate Suite stays
 under its own commercial terms.
 
 © Daniel Ron Stevens. All rights reserved.
+
+
+## Paid audit
+Agent Trust Audit $149: https://phantomworxstore.gumroad.com/l/ofydc
